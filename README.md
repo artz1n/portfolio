@@ -1,21 +1,27 @@
-# Arthur Rosa — Portfólio
+# Arthur Rosa — Portfolio
 
-Estudante de **Análise e Desenvolvimento de Sistemas na UniFacens** (Sorocaba/SP),
-entrando no 3º semestre em 2027 e buscando estágio em desenvolvimento de software
-(remoto, híbrido ou presencial em Sorocaba).
+**Systems Analysis and Development student at UniFacens** (Sorocaba, Brazil),
+starting my 3rd semester in 2027 and looking for a software development internship
+(remote, hybrid, or on-site in Sorocaba).
 
-## Currículos
+## Resumes
 
-- 📄 [Currículo em português](Arthur%20Rosa%20-%20Curriculo%20Atualizado.pdf)
 - 📄 [Resume in English](Arthur%20Rosa%20-%20English%20Resume.pdf)
+- 📄 [Currículo em português](Arthur%20Rosa%20-%20Curriculo%20Atualizado.pdf)
 
-## Stack atual
+## Current stack
 
-- **Java** e **MySQL** (projetos acadêmicos com JDBC e padrão DAO)
-- **CS50x** (Harvard) em andamento — fundamentos de ciência da computação
-- **Git/GitHub** em estudo
+- **Java** and **MySQL/SQL** (coursework and self-study)
+- **CS50x** (Harvard) in progress — computer science fundamentals
+- **Git/GitHub** in progress
 
-## Contato
+## Experience
+
+- **Technical Support (CNC machines)** at Metalique Engenharia Tecnologia since
+  Jan 2026 — troubleshooting, customer support, and problem-solving in an
+  industrial environment.
+
+## Contact
 
 - [LinkedIn](https://www.linkedin.com/in/arthur-rosa-0bb719446/)
 - [GitHub](https://github.com/artz1n)
